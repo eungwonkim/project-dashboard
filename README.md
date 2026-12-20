@@ -3,7 +3,20 @@
 프로젝트 데이터(CSV·엑셀·JSON 등)를 주고 말로 요청하면, **회사 표준 디자인의 현황판(대시보드)** 을 만드는 Claude Code 스킬입니다.
 화면의 디자인과 구성 틀은 늘 같고, 내용(지표·분류·카드)은 프로젝트 데이터에 맞춰 달라집니다.
 
+- GitHub: https://github.com/eungwonkim/project-dashboard
+- 내려받기(zip): https://kewportal.duckdns.org/public/nds-sales-dashboard-report#nrp-10
+
 ## 설치
+
+**git으로 받기**
+
+```bash
+git clone https://github.com/eungwonkim/project-dashboard.git ~/.claude/skills/project-dashboard
+```
+
+최신으로 바꿀 때는 그 폴더에서 `git pull`.
+
+**zip으로 받기**
 
 1. `project-dashboard.zip`을 받아 압축을 풉니다.
 2. `project-dashboard` 폴더를 `~/.claude/skills/` 아래에 둡니다 (윈도우: `C:\Users\<이름>\.claude\skills\`).
