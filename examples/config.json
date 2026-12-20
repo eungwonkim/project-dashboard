@@ -1,0 +1,42 @@
+{
+ "title": "수주 현황판 (예시)",
+ "eyebrow": "SAMPLE · 가상 데이터",
+ "source": "예시 데이터",
+ "unit": "건",
+ "storageKey": "example-sales",
+ "fields": {
+  "date": "date",
+  "title": "proj",
+  "group": "cust",
+  "cat": "cat",
+  "seg": "sector",
+  "start": "start",
+  "end": "end"
+ },
+ "labels": {
+  "item": "사업",
+  "title": "사업명",
+  "group": "고객사",
+  "cat": "사업 유형",
+  "seg": "고객 구분",
+  "date": "등록일",
+  "start": "시작월",
+  "end": "종료월"
+ },
+ "fieldLabels": {
+  "team": "담당 팀",
+  "content": "사업 내용"
+ },
+ "required": [
+  "title",
+  "date"
+ ],
+ "cards": [
+  "heat",
+  "donut",
+  "seg",
+  "ending",
+  "recent"
+ ],
+ "fileName": "sales-data"
+}
